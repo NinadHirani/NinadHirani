@@ -11,10 +11,10 @@ Links labelled **reviewed demo** point to exact, tested source snapshots. These 
 | Project | What it demonstrates |
 | --- | --- |
 | [CompanionDesk](https://github.com/NinadHirani/CompanionDesk) | **Active development.** Local-first personal AI companion, offline data and cross-platform architecture. |
-| [Quantum Vehicle Routing](https://github.com/NinadHirani/Solving-the-Capacitated-Vehicle-Routing-Problem-Using-the-Quantum-Approximate-Optimization-Algorithm) | Reproducible CVRP experiments: classical optimization, QUBO, Ising conversion and QAOA simulation. |
+| [Quantum Vehicle Routing](https://github.com/NinadHirani/Solving-the-Capacitated-Vehicle-Routing-Problem-Using-the-Quantum-Approximate-Optimization-Algorithm) | Reproducible CVRP experiments: classical optimization, QUBO, Ising conversion, bounded QAOA simulation and 25 regression tests. |
 | [Quantum Algorithms Lab](https://github.com/NinadHirani/quantum-algorithms-lab) | Original measurement exercise alongside notebooks and learning archives. |
-| [ClinicalBridge](https://github.com/NinadHirani/clinicalbridge-health-project/tree/2f43925dff223f7ec0651035a93470f665e8a03e) | **Reviewed demo.** FastAPI/MCP integration and synthetic-data demonstrations; not a clinical product. |
-| [Smart Resource Allocation](https://github.com/NinadHirani/smart-resource-allocation/tree/d35b34c0e478a9955942c7f50decb7312b65a63c) | **Reviewed demo.** Full-stack NGO coordination workflow, with bounded synthetic pilot tests. |
+| [ClinicalBridge](https://github.com/NinadHirani/clinicalbridge-health-project/tree/e59350ba7c2c40206ca806882651bbe0f524ab54) | **Reviewed demo.** FastAPI/MCP interfaces, synthetic workflow dashboard, and 10 regression tests; educational demo. |
+| [Smart Resource Allocation](https://github.com/NinadHirani/smart-resource-allocation/tree/e762b8208a147d984a022e4723faa0c1fa5a318d) | **Reviewed demo.** Full-stack NGO coordination with isolated PostgreSQL task-boundary tests and manual matching fallback. |
 | [Context War](https://github.com/NinadHirani/context-war/tree/156844d8ce238447d475454e11b4cfe0471447c6) | **Reviewed demo.** Rule-based evaluation, 21 regression tests and 30 synthetic boundary cases. |
 | [Cybernetics Tech](https://github.com/NinadHirani/Cybernetics-Tech/tree/11ce9bc5502a9a5cce2ad9e4fed754b0298baed2) | **Reviewed demo.** Responsive web development and a service enquiry workflow. |
 
