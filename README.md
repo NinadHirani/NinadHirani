@@ -1,24 +1,29 @@
 # Ninad Hirani
 
-Final-year Computer Engineering student at V.V.P. Engineering College (Gujarat Technological University), Rajkot. Founder of Cybernetics Tech (2022). I work on quantum optimization and applied AI systems.
+Final-year B.E. Computer Engineering student at V.V.P. Engineering College (GTU), Rajkot. I build applied AI systems, local-first software, full-stack applications and optimization experiments.
+
+**CGPA:** 9.80/10 through Semester 6 · First rank across the college in Semesters 5 and 6 · Expected graduation: 2027
+
+## Selected engineering work
+
+| Project | What it demonstrates |
+| --- | --- |
+| [CompanionDesk](https://github.com/NinadHirani/CompanionDesk) | **Active development.** Local-first personal AI companion, offline data and cross-platform architecture. |
+| [Quantum Vehicle Routing](https://github.com/NinadHirani/Solving-the-Capacitated-Vehicle-Routing-Problem-Using-the-Quantum-Approximate-Optimization-Algorithm) | Reproducible CVRP experiments: classical optimization, QUBO, Ising conversion and QAOA simulation. |
+| [Quantum Algorithms Lab](https://github.com/NinadHirani/quantum-algorithms-lab) | Original measurement exercise alongside notebooks and learning archives. |
+| [ClinicalBridge](https://github.com/NinadHirani/clinicalbridge-health-project) | FastAPI/MCP integration and synthetic-data demonstrations; not a clinical product. |
+| [Smart Resource Allocation](https://github.com/NinadHirani/smart-resource-allocation) | Full-stack NGO coordination workflow, with bounded synthetic pilot tests. |
+| [Context War](https://github.com/NinadHirani/context-war) | Rule-based evaluation with documented synthetic API regression cases. |
+| [Cybernetics Tech](https://github.com/NinadHirani/Cybernetics-Tech) | Responsive web development and a service enquiry workflow. |
 
 ## Research
 
-Author of a public Zenodo preprint, [Solving the Capacitated Vehicle Routing Problem Using the Quantum Approximate Optimization Algorithm: A Benchmark Against Classical Guided Local Search](https://doi.org/10.5281/zenodo.23394482), with a companion code release, [Quantum Optimization Pipeline for the CVRP](https://doi.org/10.5281/zenodo.24433714) (v1.1). The benchmark reports an honest negative result for QAOA at the tested scale, with limitations stated up front.
+Public Zenodo preprint: [Solving the Capacitated Vehicle Routing Problem Using the Quantum Approximate Optimization Algorithm: A Benchmark Against Classical Guided Local Search](https://doi.org/10.5281/zenodo.23394482). [Companion code release (v1.1)](https://doi.org/10.5281/zenodo.24433714). The benchmark reports a negative result for QAOA at the tested scale; it does not claim quantum advantage.
 
-## Quantum algorithms lab
+## Areas of interest
 
-A lab notebook for implementing quantum algorithms: QAOA, QUBO and Ising formulations with Qiskit, Qiskit Aer and PennyLane → [quantum-algorithms-lab](https://github.com/NinadHirani/quantum-algorithms-lab).
+Python · JavaScript/TypeScript · React · Node.js · FastAPI · AI agents · ML · Computer vision · Quantum optimization
 
-## Applied AI
+I'm interested in AI/ML and software engineering internships and junior roles. The repositories document the boundary between verified demos, research and ongoing development; a passing test is not a production certification.
 
-- [ClinicalBridge](https://github.com/NinadHirani/clinicalbridge-health-project): a Model Context Protocol server exposing clinical decision-support tools to AI agents (FastAPI, deployed; Agents Assemble hackathon, May 2026).
-- [Smart Resource Allocation](https://github.com/NinadHirani/smart-resource-allocation): a Gemini-integrated volunteer coordination platform for NGOs (deployed; live demo at https://smart-resource-ninad-2026.web.app).
-
-## Venture
-
-[Cybernetics Tech](https://github.com/NinadHirani/Cybernetics-Tech), a student-run software venture building web and software projects end to end since April 2022 (cybernetics-tech.vercel.app).
-
-## Links
-
-[Portfolio](https://www.ninadhirani.me) · [ORCID](https://orcid.org/0009-0009-5448-573X) · [Zenodo paper](https://doi.org/10.5281/zenodo.23394482) · [Zenodo code](https://doi.org/10.5281/zenodo.24433714) · [LinkedIn](https://www.linkedin.com/in/ninad-hirani-478038287/)
+[Portfolio](https://www.ninadhirani.me) · [LinkedIn](https://www.linkedin.com/in/ninad-hirani-478038287/) · [ORCID](https://orcid.org/0009-0009-5448-573X)
