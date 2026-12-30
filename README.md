@@ -22,7 +22,7 @@ Links labelled **reviewed demo** point to exact, tested source snapshots. These 
 
 - [Code Hunger](https://github.com/NinadHirani/Code-Hunger-main/tree/e4fa7c6abbbf6b0dddd8c5ff077ec6e2b31e49a2) — local programming-practice interface with per-problem drafts, manual progress and desktop/phone viewport regression checks; remote execution is intentionally disabled.
 - [Shorts Factory workflow](https://github.com/NinadHirani/Ninads-Private-Workflow/tree/6133f1897f86abba87098c69558358490d5ed86f) — local 9:16 video export, timed captions, review-bound export packets and 203 passing tests; automated publication is disabled.
-- [Nomance](https://github.com/NinadHirani/nomance-dating-site/tree/33783bdc6632bc13f4afeb64e9db397702f30557) — mobile-responsive web prototype with mock-data tests; not a live safety-reviewed dating service.
+- [Nomance](https://github.com/NinadHirani/nomance-dating-site/tree/c24914bb6351e4de939c2e61973f692951d81fb4) — mobile-responsive web prototype with bounded coach inputs and passing desktop/mobile mock-data end-to-end tests; not a live safety-reviewed dating service.
 
 - [PrivChat reference protocol](https://github.com/NinadHirani/privchat/tree/f8adc14f3183f288a643d3a1263117a7c019b338) — **reviewed development snapshot**; 19 protocol tests including two real loopback CLI peers and verified delivery acknowledgements. Public app distribution and device-to-device verification remain on hold.
 
