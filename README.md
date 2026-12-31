@@ -24,7 +24,7 @@ Links labelled **reviewed demo** point to exact, tested source snapshots. These 
 - [Shorts Factory workflow](https://github.com/NinadHirani/Ninads-Private-Workflow/tree/6133f1897f86abba87098c69558358490d5ed86f) — local 9:16 video export, timed captions, review-bound export packets and 203 passing tests; automated publication is disabled.
 - [Nomance](https://github.com/NinadHirani/nomance-dating-site/tree/c24914bb6351e4de939c2e61973f692951d81fb4) — mobile-responsive web prototype with bounded coach inputs and passing desktop/mobile mock-data end-to-end tests; not a live safety-reviewed dating service.
 
-- [PrivChat reference protocol](https://github.com/NinadHirani/privchat/tree/f8adc14f3183f288a643d3a1263117a7c019b338) — **reviewed development snapshot**; 19 protocol tests including two real loopback CLI peers and verified delivery acknowledgements. Public app distribution and device-to-device verification remain on hold.
+- [PrivChat reference protocol](https://github.com/NinadHirani/privchat/tree/45c43219ffb402305bbc5fc4ea5d90981ae285df) — **reviewed development snapshot**; 19 protocol tests including real loopback CLI peers and delivery acknowledgements; Flutter APK build and offline Android emulator onboarding [CI passed](https://github.com/NinadHirani/privchat/actions/runs/52889508290). Public app distribution and physical device-to-device verification remain on hold.
 
 ## Research
 
