@@ -1,32 +1,42 @@
-# Ninad Hirani
-
 <p align="center">
-  <img src="./assets/pixel-lab.svg" width="960" alt="Ninad Hirani's animated pixel-art developer lab — a night-time workspace, CompanionDesk, 9.80/10 CGPA and college rank 1 in Semesters 5 and 6." />
+  <img src="./assets/pixel-lab.svg" width="1000" alt="Ninad Hirani — animated neon city with a hovering CompanionDesk robot, rain and passing train. AI agents, local-first software and applied ML." />
 </p>
 
 <p align="center">
-  <a href="https://www.ninadhirani.me">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/ninad-hirani-478038287/">LinkedIn</a> ·
-  <a href="https://orcid.org/0009-0009-5448-573X">ORCID</a>
+  <a href="https://www.ninadhirani.me"><b>Portfolio</b></a> ·
+  <a href="https://www.linkedin.com/in/ninad-hirani-478038287/"><b>LinkedIn</b></a> ·
+  <a href="https://orcid.org/0009-0009-5448-573X"><b>Research</b></a>
 </p>
 
-Final-year B.E. Computer Engineering student at V.V.P. Engineering College (GTU), Rajkot. I build applied AI systems, local-first software, full-stack applications and optimization experiments.
+I build AI agents, local-first software, and full-stack applications. I'm currently working on CompanionDesk, a privacy-focused personal AI companion, and exploring how applied AI can solve real problems.
 
-**CGPA:** 9.80/10 through Semester 6 · First rank across the college in Semesters 5 and 6 · Expected graduation: 2027
+## Featured projects
 
-## Currently building
+<p align="center">
+  <a href="https://github.com/NinadHirani/CompanionDesk"><img src="./assets/companiondesk-card.svg" alt="CompanionDesk — local-first personal AI, active development" width="48%" /></a>
+  <a href="https://github.com/NinadHirani/Solving-the-Capacitated-Vehicle-Routing-Problem-Using-the-Quantum-Approximate-Optimization-Algorithm"><img src="./assets/quantum-card.svg" alt="Quantum CVRP — reproducible QAOA research benchmark" width="48%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/NinadHirani/privchat/tree/45c43219ffb402305bbc5fc4ea5d90981ae285df"><img src="./assets/privchat-card.svg" alt="PrivChat — tested development snapshot" width="48%" /></a>
+  <a href="https://github.com/NinadHirani/clinicalbridge-health-project/tree/e59350ba7c2c40206ca806882651bbe0f524ab54"><img src="./assets/clinicalbridge-card.svg" alt="ClinicalBridge — reviewed educational demo" width="48%" /></a>
+</p>
 
-[**CompanionDesk**](https://github.com/NinadHirani/CompanionDesk) — a privacy-focused personal AI desktop companion exploring local-first architecture, memory and contextual assistance. Active development.
+## Tech stack
 
-## Technology stack
+**Languages:** Python · JavaScript · TypeScript
 
-| Area | Tools & interests |
-| :--- | :--- |
-| Languages | Python · JavaScript · TypeScript |
-| Applications | React · Node.js · FastAPI |
-| AI & research | AI agents · Machine learning · Computer vision · Quantum optimization |
+**Engineering:** React · Node.js · FastAPI
 
-## Selected engineering work
+**Research & AI:** AI agents · Machine learning · Computer vision · Quantum optimization
+
+## Research
+
+Public Zenodo preprint: [Solving the Capacitated Vehicle Routing Problem Using the Quantum Approximate Optimization Algorithm: A Benchmark Against Classical Guided Local Search](https://doi.org/10.5281/zenodo.23394482). [Companion code release (v1.1)](https://doi.org/10.5281/zenodo.24433714). The benchmark reports a negative result for QAOA at the tested scale; it does not claim quantum advantage.
+
+<details>
+<summary><b>More projects & engineering evidence</b></summary>
+
+### Selected engineering work
 
 Links labelled **reviewed demo** point to exact, tested source snapshots. These snapshots may differ from the existing hosted apps; no live service is required for the demos.
 
@@ -40,7 +50,7 @@ Links labelled **reviewed demo** point to exact, tested source snapshots. These 
 | [Context War](https://github.com/NinadHirani/context-war/tree/156844d8ce238447d475454e11b4cfe0471447c6) | **Reviewed demo.** Rule-based evaluation, 21 regression tests and 30 synthetic boundary cases. |
 | [Cybernetics Tech](https://github.com/NinadHirani/Cybernetics-Tech/tree/d3de432c58bf3f7c60bc8f204ba649cfc388cbb2) | **Reviewed demo.** Responsive service-site development, nine-route mobile-browser verification and a manual enquiry draft workflow. |
 
-## Additional tested demonstrations
+### Additional tested demonstrations
 
 - [Code Hunger](https://github.com/NinadHirani/Code-Hunger-main/tree/e4fa7c6abbbf6b0dddd8c5ff077ec6e2b31e49a2) — local programming-practice interface with per-problem drafts, manual progress and desktop/phone viewport regression checks; remote execution is intentionally disabled.
 - [Shorts Factory workflow](https://github.com/NinadHirani/Ninads-Private-Workflow/tree/6133f1897f86abba87098c69558358490d5ed86f) — local 9:16 video export, timed captions, review-bound export packets and 203 passing tests; automated publication is disabled.
@@ -48,12 +58,12 @@ Links labelled **reviewed demo** point to exact, tested source snapshots. These 
 
 - [PrivChat reference protocol](https://github.com/NinadHirani/privchat/tree/45c43219ffb402305bbc5fc4ea5d90981ae285df) — **tested development snapshot on main**; 19 protocol tests including real loopback CLI peers and delivery acknowledgements; Flutter APK build and offline Android emulator onboarding [CI passed](https://github.com/NinadHirani/privchat/actions/runs/52889508290). Public app distribution and physical device-to-device verification remain on hold.
 
-## Research
+The repositories document the boundary between verified demos, research and ongoing development; a passing test is not a production certification.
 
-Public Zenodo preprint: [Solving the Capacitated Vehicle Routing Problem Using the Quantum Approximate Optimization Algorithm: A Benchmark Against Classical Guided Local Search](https://doi.org/10.5281/zenodo.23394482). [Companion code release (v1.1)](https://doi.org/10.5281/zenodo.24433714). The benchmark reports a negative result for QAOA at the tested scale; it does not claim quantum advantage.
+</details>
 
-## Let's connect
+---
 
-I'm interested in AI/ML and software engineering internships and junior roles. The repositories document the boundary between verified demos, research and ongoing development; a passing test is not a production certification.
+Open to AI/ML and software engineering internships and junior roles.
 
 [Portfolio](https://www.ninadhirani.me) · [LinkedIn](https://www.linkedin.com/in/ninad-hirani-478038287/) · [ORCID](https://orcid.org/0009-0009-5448-573X)
