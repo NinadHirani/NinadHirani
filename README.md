@@ -1,42 +1,21 @@
-<p align="center">
-  <img src="./assets/galactic-hero.svg" width="1000" alt="Ninad Hirani — a Star Wars-inspired galactic engineering archive with an original animated starship, golden planet and orbital paths." />
-</p>
+<a href="https://www.ninadhirani.me/"><img width="100%" src="./assets/origin-hilt.svg" alt="Ninad Hirani · Software engineering and AI · Enter my 3D portfolio"/></a>
 
-<p align="center">
-  <a href="https://www.ninadhirani.me"><b>Portfolio</b></a> ·
-  <a href="https://www.linkedin.com/in/ninad-hirani-478038287/"><b>LinkedIn</b></a> ·
-  <a href="https://orcid.org/0009-0009-5448-573X"><b>Research</b></a>
-</p>
+<p align="center"><a href="https://www.ninadhirani.me/">Explore the 3D portfolio</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/ninad-hirani-478038287/">LinkedIn</a> &nbsp; / &nbsp; <a href="https://orcid.org/0009-0009-5448-573X">ORCID</a></p>
 
-I build AI agents, local-first software, and full-stack applications. I'm currently working on CompanionDesk, a privacy-focused personal AI companion, and exploring how applied AI can solve real problems.
+I'm Ninad, a computer engineering student from Rajkot. I'm building [CompanionDesk](https://github.com/NinadHirani/CompanionDesk) around a question I keep coming back to. How much can a desktop assistant remember and do while keeping your data on your own machine?
 
-## Mission archive
+### Projects
 
-<p align="center">
-  <a href="https://github.com/NinadHirani/CompanionDesk"><img src="./assets/galactic-companion.svg" alt="CompanionDesk — local-first personal AI, active development" width="48%" /></a>
-  <a href="https://github.com/NinadHirani/Solving-the-Capacitated-Vehicle-Routing-Problem-Using-the-Quantum-Approximate-Optimization-Algorithm"><img src="./assets/galactic-quantum.svg" alt="Quantum CVRP — reproducible QAOA research benchmark" width="48%" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/NinadHirani/privchat/tree/45c43219ffb402305bbc5fc4ea5d90981ae285df"><img src="./assets/galactic-privchat.svg" alt="PrivChat — tested development snapshot" width="48%" /></a>
-  <a href="https://github.com/NinadHirani/clinicalbridge-health-project/tree/e59350ba7c2c40206ca806882651bbe0f524ab54"><img src="./assets/galactic-clinical.svg" alt="ClinicalBridge — reviewed educational demo" width="48%" /></a>
-</p>
+[**PrivChat**](https://github.com/NinadHirani/privchat/tree/45c43219ffb402305bbc5fc4ea5d90981ae285df) · I tested message delivery between two local peers and tried the Android onboarding flow in an emulator. Testing between two phones is still on my list.
 
-## Systems & tools
+[**ClinicalBridge**](https://github.com/NinadHirani/clinicalbridge-health-project/tree/e59350ba7c2c40206ca806882651bbe0f524ab54) · A sandbox for trying out healthcare workflows with synthetic records, FastAPI and MCP.
 
-**Languages:** Python · JavaScript · TypeScript
-
-**Engineering:** React · Node.js · FastAPI
-
-**Research & AI:** AI agents · Machine learning · Computer vision · Quantum optimization
-
-## Research logs
-
-Public Zenodo preprint: [Solving the Capacitated Vehicle Routing Problem Using the Quantum Approximate Optimization Algorithm: A Benchmark Against Classical Guided Local Search](https://doi.org/10.5281/zenodo.23394482). [Companion code release (v1.1)](https://doi.org/10.5281/zenodo.24433714). The benchmark reports a negative result for QAOA at the tested scale; it does not claim quantum advantage.
+[**Quantum vehicle routing**](https://github.com/NinadHirani/Solving-the-Capacitated-Vehicle-Routing-Problem-Using-the-Quantum-Approximate-Optimization-Algorithm) · I compared QAOA with classical guided local search for delivery routes with vehicle capacity limits. At the scale I tested, QAOA didn’t beat the classical approach. [Read the preprint](https://doi.org/10.5281/zenodo.23394482) · [Reproduce the benchmark](https://doi.org/10.5281/zenodo.24433714)
 
 <details>
-<summary><b>More projects & engineering evidence</b></summary>
+<summary><b>More projects, tests and limitations</b></summary>
 
-### Selected engineering work
+
 
 Links labelled **reviewed demo** point to exact, tested source snapshots. These snapshots may differ from the existing hosted apps; no live service is required for the demos.
 
@@ -58,12 +37,7 @@ Links labelled **reviewed demo** point to exact, tested source snapshots. These 
 
 - [PrivChat reference protocol](https://github.com/NinadHirani/privchat/tree/45c43219ffb402305bbc5fc4ea5d90981ae285df) — **tested development snapshot on main**; 19 protocol tests including real loopback CLI peers and delivery acknowledgements; Flutter APK build and offline Android emulator onboarding [CI passed](https://github.com/NinadHirani/privchat/actions/runs/52889508290). Public app distribution and physical device-to-device verification remain on hold.
 
-The repositories document the boundary between verified demos, research and ongoing development; a passing test is not a production certification.
 
 </details>
 
----
-
-Open to AI/ML and software engineering internships and junior roles.
-
-[Portfolio](https://www.ninadhirani.me) · [LinkedIn](https://www.linkedin.com/in/ninad-hirani-478038287/) · [ORCID](https://orcid.org/0009-0009-5448-573X)
+I work mainly with Python, TypeScript, JavaScript, React, Node.js and FastAPI. I'm open to internships and junior roles in AI and software engineering.
