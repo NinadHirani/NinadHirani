@@ -1,8 +1,30 @@
 # Ninad Hirani
 
+<p align="center">
+  <img src="./assets/pixel-lab.svg" width="960" alt="Ninad Hirani's animated pixel-art developer lab — a night-time workspace, CompanionDesk, 9.80/10 CGPA and college rank 1 in Semesters 5 and 6." />
+</p>
+
+<p align="center">
+  <a href="https://www.ninadhirani.me">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/ninad-hirani-478038287/">LinkedIn</a> ·
+  <a href="https://orcid.org/0009-0009-5448-573X">ORCID</a>
+</p>
+
 Final-year B.E. Computer Engineering student at V.V.P. Engineering College (GTU), Rajkot. I build applied AI systems, local-first software, full-stack applications and optimization experiments.
 
 **CGPA:** 9.80/10 through Semester 6 · First rank across the college in Semesters 5 and 6 · Expected graduation: 2027
+
+## Currently building
+
+[**CompanionDesk**](https://github.com/NinadHirani/CompanionDesk) — a privacy-focused personal AI desktop companion exploring local-first architecture, memory and contextual assistance. Active development.
+
+## Technology stack
+
+| Area | Tools & interests |
+| :--- | :--- |
+| Languages | Python · JavaScript · TypeScript |
+| Applications | React · Node.js · FastAPI |
+| AI & research | AI agents · Machine learning · Computer vision · Quantum optimization |
 
 ## Selected engineering work
 
@@ -30,9 +52,7 @@ Links labelled **reviewed demo** point to exact, tested source snapshots. These 
 
 Public Zenodo preprint: [Solving the Capacitated Vehicle Routing Problem Using the Quantum Approximate Optimization Algorithm: A Benchmark Against Classical Guided Local Search](https://doi.org/10.5281/zenodo.23394482). [Companion code release (v1.1)](https://doi.org/10.5281/zenodo.24433714). The benchmark reports a negative result for QAOA at the tested scale; it does not claim quantum advantage.
 
-## Areas of interest
-
-Python · JavaScript/TypeScript · React · Node.js · FastAPI · AI agents · ML · Computer vision · Quantum optimization
+## Let's connect
 
 I'm interested in AI/ML and software engineering internships and junior roles. The repositories document the boundary between verified demos, research and ongoing development; a passing test is not a production certification.
 
