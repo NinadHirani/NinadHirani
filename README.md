@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/pixel-lab.svg" width="1000" alt="Ninad Hirani — animated neon city with a hovering CompanionDesk robot, rain and passing train. AI agents, local-first software and applied ML." />
+  <img src="./assets/galactic-hero.svg" width="1000" alt="Ninad Hirani — a Star Wars-inspired galactic engineering archive with an original animated starship, golden planet and orbital paths." />
 </p>
 
 <p align="center">
@@ -10,18 +10,18 @@
 
 I build AI agents, local-first software, and full-stack applications. I'm currently working on CompanionDesk, a privacy-focused personal AI companion, and exploring how applied AI can solve real problems.
 
-## Featured projects
+## Mission archive
 
 <p align="center">
-  <a href="https://github.com/NinadHirani/CompanionDesk"><img src="./assets/companiondesk-card.svg" alt="CompanionDesk — local-first personal AI, active development" width="48%" /></a>
-  <a href="https://github.com/NinadHirani/Solving-the-Capacitated-Vehicle-Routing-Problem-Using-the-Quantum-Approximate-Optimization-Algorithm"><img src="./assets/quantum-card.svg" alt="Quantum CVRP — reproducible QAOA research benchmark" width="48%" /></a>
+  <a href="https://github.com/NinadHirani/CompanionDesk"><img src="./assets/galactic-companion.svg" alt="CompanionDesk — local-first personal AI, active development" width="48%" /></a>
+  <a href="https://github.com/NinadHirani/Solving-the-Capacitated-Vehicle-Routing-Problem-Using-the-Quantum-Approximate-Optimization-Algorithm"><img src="./assets/galactic-quantum.svg" alt="Quantum CVRP — reproducible QAOA research benchmark" width="48%" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/NinadHirani/privchat/tree/45c43219ffb402305bbc5fc4ea5d90981ae285df"><img src="./assets/privchat-card.svg" alt="PrivChat — tested development snapshot" width="48%" /></a>
-  <a href="https://github.com/NinadHirani/clinicalbridge-health-project/tree/e59350ba7c2c40206ca806882651bbe0f524ab54"><img src="./assets/clinicalbridge-card.svg" alt="ClinicalBridge — reviewed educational demo" width="48%" /></a>
+  <a href="https://github.com/NinadHirani/privchat/tree/45c43219ffb402305bbc5fc4ea5d90981ae285df"><img src="./assets/galactic-privchat.svg" alt="PrivChat — tested development snapshot" width="48%" /></a>
+  <a href="https://github.com/NinadHirani/clinicalbridge-health-project/tree/e59350ba7c2c40206ca806882651bbe0f524ab54"><img src="./assets/galactic-clinical.svg" alt="ClinicalBridge — reviewed educational demo" width="48%" /></a>
 </p>
 
-## Tech stack
+## Systems & tools
 
 **Languages:** Python · JavaScript · TypeScript
 
@@ -29,7 +29,7 @@ I build AI agents, local-first software, and full-stack applications. I'm curren
 
 **Research & AI:** AI agents · Machine learning · Computer vision · Quantum optimization
 
-## Research
+## Research logs
 
 Public Zenodo preprint: [Solving the Capacitated Vehicle Routing Problem Using the Quantum Approximate Optimization Algorithm: A Benchmark Against Classical Guided Local Search](https://doi.org/10.5281/zenodo.23394482). [Companion code release (v1.1)](https://doi.org/10.5281/zenodo.24433714). The benchmark reports a negative result for QAOA at the tested scale; it does not claim quantum advantage.
 
