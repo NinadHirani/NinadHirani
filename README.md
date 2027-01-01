@@ -1,4 +1,4 @@
-<a href="https://www.ninadhirani.me/"><img width="100%" src="./assets/darksaber.svg" alt="Ninad Hirani · Software engineering and AI · Animated Darksaber · Enter my 3D portfolio"/></a>
+<a href="https://www.ninadhirani.me/"><img width="100%" src="./assets/darksaber-wide.svg" alt="Ninad Hirani · Software engineering and AI · Animated Darksaber · Enter my 3D portfolio"/></a>
 
 <p align="center"><a href="https://www.ninadhirani.me/">Explore the 3D portfolio</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/ninad-hirani-478038287/">LinkedIn</a> &nbsp; / &nbsp; <a href="https://orcid.org/0009-0009-5448-573X">ORCID</a></p>
 
